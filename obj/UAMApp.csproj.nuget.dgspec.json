@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\UAMApp\\UAMApp.csproj": {}
+    "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\PracticaProyecto\\UAMApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\UAMApp\\UAMApp.csproj": {
+    "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\PracticaProyecto\\UAMApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\UAMApp\\UAMApp.csproj",
+        "projectUniqueName": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\PracticaProyecto\\UAMApp.csproj",
         "projectName": "UAMApp",
-        "projectPath": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\UAMApp\\UAMApp.csproj",
+        "projectPath": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\PracticaProyecto\\UAMApp.csproj",
         "packagesPath": "C:\\Users\\jadg\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\UAMApp\\obj\\",
+        "outputPath": "C:\\Users\\jadg\\Desktop\\ProyectoFinalTest\\PracticaProyecto\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jadg\\AppData\\Roaming\\NuGet\\NuGet.Config"
